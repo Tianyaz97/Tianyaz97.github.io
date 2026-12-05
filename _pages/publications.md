@@ -30,8 +30,8 @@ title: "Publications"
 <section class="section-card">
   <h2>Journal Publications</h2>
   <ol>
-    <li>Jingzhou Shen, <strong>Tianya Zhao</strong>, and Xuyu Wang, "A Geometric Algebra-Informed 3D Gaussian Splatting Framework for Wireless Scene Representation," <em><i style="color: red;">IEEE Journal on Selected Areas in Communications</i></em>, accepted, to appear.</li>
     <li>Yujie Sun, Guanqun Cao, <strong>Tianya Zhao</strong>, Xuyu Wang, and Shiwen Mao, "Functional Data Analysis and Deep Learning Theory for Wireless Networks: A Tutorial," <em><i style="color: red;">IEEE Communications Surveys and Tutorials</i></em>, accepted, to appear.</li>
+    <li>Jingzhou Shen, <strong>Tianya Zhao</strong>, and Xuyu Wang, "A Geometric Algebra-Informed 3D Gaussian Splatting Framework for Wireless Scene Representation," <em><i style="color: red;">IEEE Journal on Selected Areas in Communications</i></em>, accepted, to appear.</li>
     <li><strong>Tianya Zhao</strong> and Xuyu Wang, "Data-free Backdoor Attacks on Pre-trained Human Activity Sensing Models in IoT Systems," <em><i style="color: red;">IEEE Transactions on Mobile Computing</i></em>, Early Access, Oct. 2026. DOI: 10.1109/TMC.2026.3745275.</li>
     <li><strong>Tianya Zhao</strong>, Junqing Zhang, Jun Dai, Xiaoyan Sun, and Xuyu Wang, "Unveiling the Threat: Data-Free Backdoor Attacks on Pre-Trained Models for RF Fingerprinting," <em><i style="color: red;">IEEE Transactions on Mobile Computing</i></em>, vol.25, no.4, pp.5421-5433, Apr. 2026. DOI: 10.1109/TMC.2025.3628527.</li>
     <li><strong>Tianya Zhao</strong>, Junqing Zhang, Shiwen Mao, and Xuyu Wang, "Explanation-guided backdoor attacks against model-agnostic RF fingerprinting systems", <em><i style="color: red;">IEEE Transactions on Mobile Computing</i></em>, vol.24, no.3, pp.2029-2042, Mar. 2025. DOI: 10.1109/TMC.2024.3487967.</li>
