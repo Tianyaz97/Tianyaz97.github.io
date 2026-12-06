@@ -56,6 +56,6 @@ title: "Home"
 <section class="section-card">
   <h2>Visitor Map</h2>
   <div style="width: 220px; height: auto; overflow: hidden;">
-    <script type="text/javascript" id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=Mlfw5u2_P8S719B3TKDw7wNb4-gZunfTvgXVLD0rLCY&cl=ffffff&w=a"></script>
+    <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=iXPE-y07Uae6R5POZ3N_yKfehASxXmLPU5NzRX8ZXHo&cl=ffffff&w=a"></script>
   </div>
 </section>
