@@ -52,10 +52,3 @@ title: "Home"
     <li><strong>Teaching Assistant</strong>, Machine Learning, Florida International University, Fall 2022 - Summer 2024.</li>
   </ul>
 </section>
-
-<section class="section-card">
-  <h2>Visitor Map</h2>
-  <div style="width: 220px; height: auto; overflow: hidden;">
-    <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=iXPE-y07Uae6R5POZ3N_yKfehASxXmLPU5NzRX8ZXHo&cl=ffffff&w=a"></script>
-  </div>
-</section>
